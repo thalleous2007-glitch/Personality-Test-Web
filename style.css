@@ -1,0 +1,116 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    margin: 0;
+    text-align: center;
+    font-size: 23px;
+}
+
+/* ===== HEADER ===== */
+h1 {
+    font-weight: bold;
+    font-family: 'Times New Roman', serif;
+    color: rgb(86, 86, 235);
+    font-size: 70px;
+}
+
+/* ===== SCREEN ===== */
+.screen {
+    display: none;
+    padding: 40px;
+    animation: fade 0.4s ease;
+}
+
+.active {
+    display: block;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== CARD ===== */
+.screen {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 12px 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* ===== INPUT ===== */
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ===== ANSWERS ===== */
+.answers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.answers label {
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #f9f9f9;
+}
+
+.answers label:hover {
+    background: #e3f2fd;
+}
+
+.answers input {
+    display: none;
+}
+
+.answers input:checked + span {
+    background: #4CAF50;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+/* ===== PROGRESS BAR ===== */
+#progress {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4CAF50;
+    border-radius: 10px;
+    transition: 0.3s;
+}

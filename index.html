@@ -1,0 +1,63 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personality Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== LANDING ===== -->
+<div id="landing" class="screen active">
+    <h1>Personality Test</h1>
+    <p>
+        Bài kiểm tra này sẽ giúp bạn khám phá tính cách của mình 
+        dựa trên cách bạn trả lời các câu hỏi.
+    </p>
+    <button onclick="goToSetup()">Tham gia</button>
+</div>
+
+<!-- ===== SETUP ===== -->
+<div id="setup" class="screen">
+    <h2>Chọn số câu hỏi</h2>
+
+    <input id="num-questions" type="number" placeholder="1 - 100">
+
+    <br><br>
+    <button id="start-btn" disabled onclick="startQuiz()">Bắt đầu</button>
+</div>
+
+<!-- ===== QUIZ ===== -->
+<div id="quiz" class="screen">
+    <h2>Câu hỏi</h2>
+    <div id="quiz-container"></div>
+    <button onclick="goToTopic()">Tiếp tục</button>
+</div>
+
+<!-- ===== TOPIC ===== -->
+<div id="topic" class="screen">
+    <h2>Chọn chủ đề</h2>
+
+    <select id="topic-select">
+        <option value="1">Baby Animals</option>
+        <option value="2">Brooklyn 99</option>
+        <option value="3">Disney</option>
+        <option value="4">Hogwarts</option>
+        <option value="5">Myers Briggs</option>
+        <option value="6">Sesame Street</option>
+        <option value="7">Star Wars</option>
+        <option value="8">Vegetables</option>
+    </select>
+
+    <br><br>
+    <button onclick="submitQuiz()">Xem kết quả</button>
+</div>
+
+<!-- ===== RESULT ===== -->
+<div id="result" class="screen">
+    <h2>Kết quả</h2>
+    <p id="result-text"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
